@@ -1,0 +1,17 @@
+{
+  "name": "str-unit-economics-ltv-cac-payback",
+  "displayName": "Auditing Unit Economics (Contribution Margin, LTV/CAC, and Payback) (Kiểm toán kinh tế học đơn vị: Biên đóng góp, LTV/CAC và thời gian hoàn vốn)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/str-unit-economics-ltv-cac-payback",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Auditing Unit Economics (Contribution Margin, LTV/CAC, and Payback) | Kiểm toán kinh tế học đơn vị: Biên đóng góp, LTV/CAC và thời gian hoàn vốn - Đánh giá hiệu quả kinh tế trên từng",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply str-unit-economics-ltv-cac-payback (Kiểm toán kinh tế học đơn vị: Biên đóng góp, LTV/CAC và thời gian hoàn vốn) to my current task",
+    "Validate inputs and checklist for str-unit-economics-ltv-cac-payback"
+  ]
+}
